@@ -1,0 +1,24 @@
+# Large source raster and generated overview files
+gt30w020n40*
+*.ovr
+
+# Desktop GIS project/cache files
+*.aprx
+*.qgz
+*.qgs
+*.lock
+*.aux.xml
+*.gdb/
+info/
+ImportLog/
+Index/
+GpMessages/
+.backups/
+
+# Archives and temporary outputs
+*.zip
+~$*
+
+# System files
+Thumbs.db
+.DS_Store
